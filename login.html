@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | WaterCare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-bg">
+  <header class="navbar">
+    <div class="logo">💧 WaterCare</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="report.html">Report Issue</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-wrapper">
+      <div class="card auth-card">
+        <h2>Citizen Login</h2>
+        <p class="muted">Login to report issues and track complaint status.</p>
+        <form id="citizenLoginForm" class="form">
+          <div class="form-group">
+            <label for="citizenEmail">Email</label>
+            <input type="email" id="citizenEmail" placeholder="citizen@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="citizenPassword">Password</label>
+            <input type="password" id="citizenPassword" placeholder="Enter password" required />
+          </div>
+
+          <button type="submit" class="btn primary full-width">Login as Citizen</button>
+        </form>
+      </div>
+
+      <div class="card auth-card">
+        <h2>Admin Login</h2>
+        <p class="muted">Login to manage complaints and view analytics.</p>
+        <form id="adminLoginForm" class="form">
+          <div class="form-group">
+            <label for="adminId">Admin ID</label>
+            <input type="text" id="adminId" placeholder="ADMIN-001" required />
+          </div>
+
+          <div class="form-group">
+            <label for="adminPassword">Password</label>
+            <input type="password" id="adminPassword" placeholder="Enter password" required />
+          </div>
+
+          <button type="submit" class="btn secondary full-width">Login as Admin</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

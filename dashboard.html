@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | WaterCare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div>
+        <h2 class="sidebar-logo">💧 WaterCare</h2>
+        <p class="sidebar-subtitle">Admin Panel</p>
+      </div>
+
+      <ul class="sidebar-menu">
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="#">Complaints</a></li>
+        <li><a href="#">Analytics</a></li>
+        <li><a href="#">Field Teams</a></li>
+        <li><a href="#">Users</a></li>
+        <li><a href="index.html">Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-main">
+      <section class="dashboard-top">
+        <div>
+          <h1>Complaint Monitoring Dashboard</h1>
+          <p class="muted">Monitor water complaints, status updates, delays, and system trends.</p>
+        </div>
+      </section>
+
+      <section class="grid cards-4 dashboard-stats">
+        <div class="stat-card">
+          <h3>1,248</h3>
+          <p>Total Complaints</p>
+        </div>
+        <div class="stat-card warning">
+          <h3>196</h3>
+          <p>Pending</p>
+        </div>
+        <div class="stat-card info">
+          <h3>120</h3>
+          <p>In Progress</p>
+        </div>
+        <div class="stat-card success">
+          <h3>932</h3>
+          <p>Resolved</p>
+        </div>
+      </section>
+
+      <section class="grid dashboard-grid">
+        <div class="card panel-card">
+          <h2>Delayed Response Alerts</h2>
+          <ul class="alert-list">
+            <li><span class="badge danger">Overdue</span> Complaint #WC1045 delayed by 18 hours</li>
+            <li><span class="badge warning">Reminder</span> Complaint #WC1032 needs field assignment</li>
+            <li><span class="badge info">Escalated</span> Complaint #WC1028 sent to senior authority</li>
+          </ul>
+        </div>
+
+        <div class="card panel-card">
+          <h2>Analytics Summary</h2>
+          <div class="analytics-list">
+            <div class="analytics-item">
+              <span>Most Common Issue</span>
+              <strong>Leakage</strong>
+            </div>
+            <div class="analytics-item">
+              <span>Peak Reporting Time</span>
+              <strong>8 AM - 11 AM</strong>
+            </div>
+            <div class="analytics-item">
+              <span>High Complaint Area</span>
+              <strong>Sector 4</strong>
+            </div>
+            <div class="analytics-item">
+              <span>Average Resolution</span>
+              <strong>24 Hours</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card table-card">
+        <div class="table-header">
+          <h2>Recent Complaints</h2>
+          <input type="text" id="searchComplaint" placeholder="Search complaint ID or location..." />
+        </div>
+
+        <div class="table-wrapper">
+          <table id="complaintTable">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Issue Type</th>
+                <th>Location</th>
+                <th>Severity</th>
+                <th>Status</th>
+                <th>Response Time</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#WC1001</td>
+                <td>Leakage</td>
+                <td>Main Road</td>
+                <td><span class="badge danger">High</span></td>
+                <td><span class="status pending">Pending</span></td>
+                <td>10 hrs</td>
+              </tr>
+              <tr>
+                <td>#WC1002</td>
+                <td>No Water Supply</td>
+                <td>Sector 4</td>
+                <td><span class="badge warning">Medium</span></td>
+                <td><span class="status progress">In Progress</span></td>
+                <td>6 hrs</td>
+              </tr>
+              <tr>
+                <td>#WC1003</td>
+                <td>Dirty Water</td>
+                <td>Green Park</td>
+                <td><span class="badge info">Low</span></td>
+                <td><span class="status resolved">Resolved</span></td>
+                <td>14 hrs</td>
+              </tr>
+              <tr>
+                <td>#WC1004</td>
+                <td>Pipe Burst</td>
+                <td>Lane 5</td>
+                <td><span class="badge danger">Emergency</span></td>
+                <td><span class="status pending">Pending</span></td>
+                <td>2 hrs</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

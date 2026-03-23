@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Report Issue | WaterCare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-bg">
+  <header class="navbar">
+    <div class="logo">💧 WaterCare</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <h1>Report a Water Issue</h1>
+      <p>Submit leakage, supply, pressure, or water quality complaints with details.</p>
+    </section>
+
+    <section class="card report-card">
+      <form id="issueForm" class="form">
+        <div class="grid form-grid">
+          <div class="form-group">
+            <label for="issueType">Issue Type</label>
+            <select id="issueType" required>
+              <option value="">Select Issue Type</option>
+              <option>Leakage</option>
+              <option>No Water Supply</option>
+              <option>Low Pressure</option>
+              <option>Dirty Water</option>
+              <option>Pipe Burst</option>
+              <option>Illegal Water Usage</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="severity">Severity</label>
+            <select id="severity" required>
+              <option value="">Select Severity</option>
+              <option>Low</option>
+              <option>Medium</option>
+              <option>High</option>
+              <option>Emergency</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid form-grid">
+          <div class="form-group">
+            <label for="fullName">Citizen Name</label>
+            <input type="text" id="fullName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactNumber">Contact Number</label>
+            <input type="tel" id="contactNumber" placeholder="Enter mobile number" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="photoUpload">Upload Photo</label>
+          <input type="file" id="photoUpload" accept="image/*" required />
+          <div id="previewWrapper" class="preview-wrapper"></div>
+        </div>
+
+        <div class="grid location-row">
+          <div class="form-group location-input">
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="Enter area / street / GPS coordinates" required />
+          </div>
+          <div class="location-btn-wrap">
+            <button type="button" class="btn secondary" onclick="getLocation()">Use Current Location</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Issue Description</label>
+          <textarea
+            id="description"
+            rows="6"
+            placeholder="Describe the issue clearly. Example: Water pipe leakage near lane 4 since morning, heavy water wastage."
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="privacyConsent" required />
+          <label for="privacyConsent">
+            I agree to submit this complaint and allow authorities to use the data for issue resolution and analysis.
+          </label>
+        </div>
+
+        <button type="submit" class="btn primary">Submit Complaint</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
